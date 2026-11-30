@@ -24,3 +24,55 @@
 @use "teachings";
 @use "typograms";
 @use "custom";
+
+// Preserve the source note's outline and use one body size at every depth.
+.science-vocation-note {
+  font-size: 1rem;
+  line-height: 1.8;
+
+  p,
+  li,
+  blockquote,
+  ul,
+  ol {
+    font-size: inherit;
+  }
+
+  ul,
+  ol {
+    padding-inline-start: 1.75em;
+    margin-block: 0.5em 1em;
+    list-style-position: outside;
+  }
+
+  ul {
+    list-style-type: disc;
+  }
+  ul ul {
+    list-style-type: circle;
+  }
+  ul ul ul {
+    list-style-type: square;
+  }
+  ol {
+    list-style-type: decimal;
+  }
+  ol ol {
+    list-style-type: lower-alpha;
+  }
+  ol ol ol {
+    list-style-type: lower-roman;
+  }
+
+  li {
+    display: list-item;
+    margin-block: 0.35em;
+  }
+
+  li::marker {
+    font-size: 1em;
+  }
+  blockquote {
+    line-height: inherit;
+  }
+}
