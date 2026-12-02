@@ -26,7 +26,8 @@
 @use "custom";
 
 // Preserve the source note's outline and use one body size at every depth.
-.science-vocation-note {
+.science-vocation-note,
+.reading-report {
   font-size: 1rem;
   line-height: 1.8;
 
