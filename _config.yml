@@ -14,11 +14,11 @@ contact_note: >
     <p><span class="fun-facts__label">Things I dislike:</span> scalability, MINE, TikTok, Neural Architecture Search, hand-wash-only.</p>
   </aside>
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
-  Yong Zhong's personal site for machine learning, representation learning, parameter generation, publications, and notes.
+  Yong Zhong's personal site for parameter generation, adaptive AI, model memory, publications, and notes.
 footer_text: >
   Powered by <a href="https://jekyllrb.com/" target="_blank">Jekyll</a> with <a href="https://github.com/alshedivat/al-folio">al-folio</a> theme.
   Hosted by <a href="https://pages.github.com/" target="_blank">GitHub Pages</a>.
-keywords: machine-learning, representation-learning, parameter-generation, diffusion-language-models, robot-learning, publications, notes
+keywords: parameter-generation, adaptive-ai, model-memory, diffusion-language-models, large-language-models, robot-learning, publications, notes
 lang: en # the language of your site (for example: en, fr, cn, ru, etc.)
 icon: avatar-icon-full.jpeg # the favicon image in /assets/img/
 

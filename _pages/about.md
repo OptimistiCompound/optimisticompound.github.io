@@ -2,7 +2,7 @@
 layout: about
 title: About
 permalink: /
-subtitle: Machine Learning · Representation Learning · Parameter Generation
+subtitle: Parameter Generation · Adaptive AI · Model Memory
 
 profile:
   align: right
@@ -24,10 +24,10 @@ latest_posts:
 ---
 
 <div class="intro-copy">
-  <strong>Yong Zhong</strong> is a rising senior in Computer Science at Southern University of Science and Technology (SUSTech). His research interests include machine learning, representation learning, and parameter generation.
+  Hi there! My name is <strong>Yong Zhong</strong>. I am a final-year undergraduate student in Computer Science at Southern University of Science and Technology (SUSTech). My research interests include parameter generation, adaptive AI, and model memory.
 </div>
 
-I am currently a visiting student at the National University of Singapore, advised by [Dr. Kai Wang](https://kaiwang960112.github.io/) and [Prof. Yang You](https://www.comp.nus.edu.sg/~youy/), working at the intersection of diffusion language models, large language models, and parameter generation. Previously, I worked with [Prof. Feng Zheng](https://sustech.edu.cn/en/faculties/zhengfeng.html) on embodied AI and robotic data generation at SUSTech.
+I am currently conducting research on language models in the CLCS Lab with Prof. Yang Xu. I am also a research intern at the HPC-AI Lab at the National University of Singapore, advised by [Dr. Kai Wang](https://kaiwang960112.github.io/) and [Prof. Yang You](https://www.comp.nus.edu.sg/~youy/), working at the intersection of diffusion language models, large language models, and parameter generation. Previously, I worked in the VIP Lab at SUSTech with [Prof. Feng Zheng](https://sustech.edu.cn/en/faculties/zhengfeng.html) and in MMLab at THU SIGS with Prof. Zhi Wang on embodied AI and robotic data generation.
 
 ---
 
